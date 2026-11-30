@@ -1,15 +1,28 @@
-[![Design. Develop. Create. — Sofi Maksimova](./banner.svg)](https://sofi-maksimova-ten.vercel.app)
 
-![Sofi Maksimova — Product Designer, based in Finland](./about.svg)
+<!-- SOFI MAKSIMOVA / PORTFOLIO -->
 
-[**Explore my portfolio →**](https://sofi-maksimova-ten.vercel.app)
+<a href="https://sofi-maksimova-ten.vercel.app">
+  <img src="./banner.svg" width="100%" alt="Design. Develop. Create." />
+</a>
 
-![Kem — Product Design Experience, June 2026 to present](./experience.svg)
+<img src="./about.svg" width="100%" alt="About me" />
 
-[![Selected projects: Kem, Aami, Dreamfection, Paratoxic, Posters in Motion](./projects.svg)](https://sofi-maksimova-ten.vercel.app)
+<img src="./experience.svg" width="100%" alt="Professional experience" />
 
-![Creative toolkit: design, motion and development](./toolkit.svg)
+<a href="https://sofi-maksimova-ten.vercel.app">
+  <img src="./projects.svg" width="100%" alt="Selected projects" />
+</a>
 
-![Let's create something](./contact.svg)
+<img src="./toolkit.svg" width="100%" alt="Creative toolkit" />
 
-[PORTFOLIO](https://sofi-maksimova-ten.vercel.app) · [LINKEDIN](https://www.linkedin.com/in/sofia-maksimova-digital-gastri/) · [EMAIL](mailto:maksimova_sofia02@mail.ru)
+<a href="https://sofi-maksimova-ten.vercel.app">
+  <img src="./contact.svg" width="100%" alt="Let's create something." />
+</a>
+
+<p align="center">
+  <a href="https://sofi-maksimova-ten.vercel.app">
+    EXPLORE PORTFOLIO ↗
+  </a>
+</p>
+
+<!-- END OF PORTFOLIO -->
