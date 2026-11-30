@@ -1,4 +1,4 @@
-<img align="right" src="https://raw.githubusercontent.com/SofiPomidorka/SofiPomidorka/main/star.svg" width="125" alt="Star"/>
+
 <img align="right" src="./star.svg" width="125" alt="Sofi Maksimova — Motion Identity"/>
 
 # Sofi Maksimova.
