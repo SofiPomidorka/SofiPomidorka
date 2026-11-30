@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 100 100">
+  <g stroke="#b9d778" stroke-width="12">
+    <path d="M50 5V95 M5 50H95 M18 18L82 82 M18 82L82 18"/>
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      from="0 50 50"
+      to="360 50 50"
+      dur="10s"
+      repeatCount="indefinite"/>
+  </g>
+</svg>
